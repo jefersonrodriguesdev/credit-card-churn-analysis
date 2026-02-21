@@ -1,0 +1,7 @@
+## 📚 Base de Dados
+Dataset disponível em:  
+https://www.kaggle.com/datasets/sakshigoyal7/credit-card-customers
+
+## 👤 Autor
+Jeferson Rodrigues  
+GitHub: https://github.com/jefersonrodriguesdev
